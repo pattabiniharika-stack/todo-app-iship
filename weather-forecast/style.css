@@ -1,0 +1,251 @@
+/* RESET */
+
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+/* BODY */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 20px;
+
+  background:
+    linear-gradient(135deg, #2563eb, #7c3aed);
+
+}
+
+/* APP */
+
+.weather-app {
+
+  width: 100%;
+  max-width: 700px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.2);
+
+  animation: fadeIn 0.5s ease;
+
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+
+  from {
+
+    opacity: 0;
+    transform: translateY(20px);
+
+  }
+
+  to {
+
+    opacity: 1;
+    transform: translateY(0);
+
+  }
+
+}
+
+/* TITLE */
+
+h1 {
+
+  text-align: center;
+
+  margin-bottom: 25px;
+
+}
+
+/* FORM */
+
+form {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+
+}
+
+input {
+
+  flex: 1;
+
+  padding: 14px;
+
+  border-radius: 10px;
+
+  border: 2px solid #d1d5db;
+
+  font-size: 16px;
+
+}
+
+input:focus {
+
+  outline: none;
+
+  border-color: #2563eb;
+
+}
+
+button {
+
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 14px 20px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+}
+
+button:hover {
+
+  opacity: 0.9;
+
+}
+
+/* LOADING */
+
+#loading {
+
+  text-align: center;
+
+  margin-top: 15px;
+
+  color: #2563eb;
+
+  font-weight: bold;
+
+}
+
+/* ERROR */
+
+#error-message {
+
+  color: red;
+
+  text-align: center;
+
+  margin-top: 10px;
+
+}
+
+/* WEATHER CARD */
+
+.weather-card {
+
+  margin-top: 20px;
+
+  text-align: center;
+
+}
+
+/* ICON */
+
+.weather-icon img {
+
+  width: 120px;
+
+}
+
+/* TEMP */
+
+.temperature {
+
+  font-size: 3rem;
+
+  font-weight: bold;
+
+  margin: 10px 0;
+
+}
+
+/* DESCRIPTION */
+
+.description {
+
+  text-transform: capitalize;
+
+  color: #6b7280;
+
+  margin-bottom: 25px;
+
+}
+
+/* GRID */
+
+.weather-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(140px, 1fr));
+
+  gap: 15px;
+
+}
+
+/* METRIC */
+
+.metric {
+
+  background: #f3f4f6;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+}
+
+/* HIDDEN */
+
+.hidden {
+
+  display: none;
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  form {
+
+    flex-direction: column;
+
+  }
+
+}
